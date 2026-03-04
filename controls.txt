@@ -1,0 +1,53 @@
+Control Identifiers:
+
+Dialog - 'Connect'    (L870, T364, R1551, B734)
+['Connect', 'Dialog', 'ConnectDialog']
+child_window(title="Connect", class_name="#32770")
+   | 
+   | GroupBox - 'Transport type'    (L888, T398, R1038, B658)
+   | ['Transport typeGroupBox', 'GroupBox', 'Transport type', 'GroupBox0', 'GroupBox1']
+   | child_window(title="Transport type", class_name="Button")
+   | 
+   | RadioButton - '&Bluetooth'    (L903, T423, R1023, B436)
+   | ['&Bluetooth', '&BluetoothRadioButton', 'RadioButton', 'RadioButton0', 'RadioButton1']
+   | child_window(title="&Bluetooth", class_name="Button")
+   | 
+   | RadioButton - '&USB'    (L903, T455, R1023, B468)
+   | ['&USBRadioButton', '&USB', 'RadioButton2']
+   | child_window(title="&USB", class_name="Button")
+   | 
+   | RadioButton - '&Wi-Fi'    (L903, T488, R1023, B501)
+   | ['RadioButton3', '&Wi-Fi', '&Wi-FiRadioButton']
+   | child_window(title="&Wi-Fi", class_name="Button")
+   | 
+   | RadioButton - '&Wi-Fi Direct'    (L903, T520, R1023, B533)
+   | ['&Wi-Fi DirectRadioButton', '&Wi-Fi Direct', 'RadioButton4']
+   | child_window(title="&Wi-Fi Direct", class_name="Button")
+   | 
+   | GroupBox - 'Details'    (L1053, T398, R1533, B658)
+   | ['Details', 'DetailsGroupBox', 'GroupBox2']
+   | child_window(title="Details", class_name="Button")
+   | 
+   | Static - 'Server IP address:'    (L1068, T423, R1293, B586)
+   | ['Server IP address:', 'Server IP address:Static', 'Static', 'Static0', 'Static1']
+   | child_window(title="Server IP address:", class_name="Static")
+   | 
+   | ComboBox - ''    (L1068, T439, R1248, B460)
+   | ['Server IP address:ComboBox', '&BluetoothComboBox', 'ComboBox']
+   | child_window(class_name="ComboBox")
+   | 
+   | Edit - '192.168.1.6'    (L1068, T439, R1248, B463)
+   | ['&BluetoothEdit', 'Edit']
+   | child_window(title="192.168.1.6", class_name="Edit")
+   | 
+   | Static - 'Tips:\n1. Connect phone and PC to same Wi-Fi AP (hot spot). \n2. Select Wi-Fi as transport on phone and start the server. It shows phone IP address at panel top.\n3. Enter that IP address into above edit box.'    (L1068, T488, R1518, B651)
+   | ['Tips:\n1. Connect phone and PC to same Wi-Fi AP (hot spot). \n2. Select Wi-Fi as transport on phone and start the server. It shows phone IP address at panel top.\n3. Enter that IP address into above edit box.', 'Tips:\n1. Connect phone and PC to same Wi-Fi AP (hot spot). \n2. Select Wi-Fi as transport on phone and start the server. It shows phone IP address at panel top.\n3. Enter that IP address into above edit box.Static', 'Static2']
+   | child_window(title="Tips:\n1. Connect phone and PC to same Wi-Fi AP (hot spot). \n2. Select Wi-Fi as transport on phone and start the server. It shows phone IP address at panel top.\n3. Enter that IP address into above edit box.", class_name="Static")
+   | 
+   | Button - '&OK'    (L1098, T683, R1173, B706)
+   | ['&OKButton', '&OK', 'Button', 'Button0', 'Button1']
+   | child_window(title="&OK", class_name="Button")
+   | 
+   | Button - '&Cancel'    (L1248, T683, R1323, B706)
+   | ['&CancelButton', '&Cancel', 'Button2']
+   | child_window(title="&Cancel", class_name="Button")
